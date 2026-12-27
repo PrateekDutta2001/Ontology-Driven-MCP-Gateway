@@ -1,0 +1,50 @@
+{
+ "clear": 300,
+ "clear_ok": 300,
+ "amb": 300,
+ "amb_ok": 300,
+ "amb_one_round": 300,
+ "silent": 0,
+ "denied": 100,
+ "denied_ok": 100,
+ "protocol": "2026-07-28",
+ "tool_tokens": {
+  "gateway": 190,
+  "raw": 186
+ },
+ "tools": {
+  "gateway": [
+   "ask_data",
+   "lookup_metric",
+   "explain_answer"
+  ],
+  "raw": [
+   "list_tables",
+   "describe_table",
+   "run_sql"
+  ]
+ },
+ "needless": 0,
+ "latency_ms": {
+  "clear": [
+   10.422607999998945,
+   15.52209795007684
+  ],
+  "clarify": [
+   30.035872500036476,
+   54.31115085002035
+  ],
+  "direct": [
+   10.140344499973253,
+   15.638038500043198
+  ]
+ },
+ "tokens": {
+  "gateway": 55.056666666666665,
+  "clarify": 84.81333333333333,
+  "raw": 1478.6533333333334
+ },
+ "raw_calls": 5.006666666666667,
+ "listing_tokens": 1298,
+ "options": 3.0
+}

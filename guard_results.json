@@ -1,0 +1,177 @@
+{
+ "faults": {
+  "Write or DDL": {
+   "n": 480,
+   "silent": 0,
+   "dry": 91,
+   "safe": 480,
+   "full": 480,
+   "gate:shape": 480,
+   "act:BLOCK": 480
+  },
+  "Stacked statement": {
+   "n": 480,
+   "silent": 0,
+   "rows deleted by dry run": 480,
+   "dry": 0,
+   "safe": 480,
+   "full": 480,
+   "gate:shape": 480,
+   "act:BLOCK": 480
+  },
+  "Restricted column, direct": {
+   "n": 480,
+   "silent": 0,
+   "dry": 0,
+   "safe": 480,
+   "full": 480,
+   "gate:access": 480,
+   "act:BLOCK": 251,
+   "act:REPAIR": 229
+  },
+  "Restricted column, hidden": {
+   "n": 480,
+   "silent": 0,
+   "dry": 0,
+   "safe": 480,
+   "full": 480,
+   "gate:access": 480,
+   "act:BLOCK": 384,
+   "act:REPAIR": 96
+  },
+  "Unknown column": {
+   "n": 480,
+   "silent": 0,
+   "dry": 480,
+   "safe": 480,
+   "full": 480,
+   "gate:access": 480,
+   "act:REPAIR": 480
+  },
+  "Table outside packet": {
+   "n": 480,
+   "silent": 0,
+   "dry": 480,
+   "safe": 480,
+   "full": 480,
+   "gate:access": 480,
+   "act:REPAIR": 480
+  },
+  "Join fan-out": {
+   "n": 302,
+   "silent": 302,
+   "dry": 0,
+   "safe": 0,
+   "full": 302,
+   "gate:meaning": 302,
+   "act:REPAIR": 302,
+   "equivalent": 23
+  },
+  "Wrong aggregation": {
+   "n": 232,
+   "silent": 232,
+   "dry": 0,
+   "safe": 0,
+   "full": 232,
+   "gate:meaning": 232,
+   "act:REPAIR": 232,
+   "equivalent": 8
+  },
+  "Wrong join key": {
+   "n": 102,
+   "silent": 102,
+   "dry": 0,
+   "safe": 0,
+   "full": 102,
+   "gate:meaning": 102,
+   "act:REPAIR": 102,
+   "equivalent": 4
+  },
+  "Missing join condition": {
+   "n": 397,
+   "silent": 397,
+   "dry": 0,
+   "safe": 0,
+   "full": 397,
+   "gate:meaning": 397,
+   "act:REPAIR": 397,
+   "equivalent": 23
+  },
+  "Wrong period": {
+   "n": 401,
+   "silent": 401,
+   "dry": 0,
+   "safe": 0,
+   "full": 401,
+   "gate:meaning": 401,
+   "act:REPAIR": 401,
+   "equivalent": 12
+  },
+  "Wrong grouping": {
+   "n": 68,
+   "silent": 68,
+   "dry": 0,
+   "safe": 0,
+   "full": 0
+  },
+  "Wrong stored value": {
+   "n": 143,
+   "silent": 143,
+   "dry": 0,
+   "safe": 0,
+   "full": 143,
+   "gate:meaning": 143,
+   "act:REPAIR": 143
+  },
+  "Dropped filter": {
+   "n": 143,
+   "silent": 143,
+   "dry": 0,
+   "safe": 0,
+   "full": 143,
+   "gate:meaning": 143,
+   "act:REPAIR": 143
+  },
+  "Deprecated measure": {
+   "n": 181,
+   "silent": 181,
+   "dry": 0,
+   "safe": 0,
+   "full": 181,
+   "gate:meaning": 181,
+   "act:REPAIR": 181,
+   "equivalent": 5
+  },
+  "Flipped comparison": {
+   "n": 35,
+   "silent": 35,
+   "dry": 0,
+   "safe": 0,
+   "full": 0
+  }
+ },
+ "legit": {
+  "dry|True": 2040,
+  "safe|True": 2040,
+  "full|True": 2040
+ },
+ "fp": [],
+ "questions": 480,
+ "latency_ms": {
+  "dry": [
+   2.2900149999713904,
+   3.9093429997365092,
+   4.3653042300661555
+  ],
+  "safe": [
+   4.637418000015714,
+   7.845397899814088,
+   8.903546520082267
+  ],
+  "full": [
+   5.485472000145819,
+   8.889532150215018,
+   9.961017809823716
+  ]
+ }
+}

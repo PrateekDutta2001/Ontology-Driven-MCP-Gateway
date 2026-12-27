@@ -1,0 +1,167 @@
+{
+ "given|1-hop": {
+  "n": 1200,
+  "complete": 1.0,
+  "exact": 0.0,
+  "tables": 84.68583333333333,
+  "tokens": 6169.303333333333,
+  "complete_ci": [
+   0.9969306538918997,
+   1.0
+  ]
+ },
+ "given|2-hop": {
+  "n": 1200,
+  "complete": 1.0,
+  "exact": 0.0,
+  "tables": 293.47833333333335,
+  "tokens": 15502.318333333333,
+  "complete_ci": [
+   0.9969306538918997,
+   1.0
+  ]
+ },
+ "given|Path search, all joins, unit cost": {
+  "n": 1200,
+  "complete": 0.9741666666666666,
+  "exact": 0.9741666666666666,
+  "tables": 2.675,
+  "tokens": 166.90916666666666,
+  "complete_ci": [
+   0.9635308055863476,
+   0.9823815327965241
+  ]
+ },
+ "given|Path search, approved joins, unit cost": {
+  "n": 1200,
+  "complete": 0.9941666666666666,
+  "exact": 0.9941666666666666,
+  "tables": 2.675,
+  "tokens": 167.635,
+  "complete_ci": [
+   0.9880182484500573,
+   0.997651576939643
+  ]
+ },
+ "given|Path search, approved joins, log-trust cost": {
+  "n": 1200,
+  "complete": 1.0,
+  "exact": 0.8158333333333333,
+  "tables": 2.9266666666666667,
+  "tokens": 195.27083333333334,
+  "complete_ci": [
+   0.9969306538918997,
+   1.0
+  ]
+ },
+ "given|Path search, approved joins, bounded-trust cost": {
+  "n": 1200,
+  "complete": 0.9975,
+  "exact": 0.9975,
+  "tables": 2.675,
+  "tokens": 167.6825,
+  "complete_ci": [
+   0.9927114773905099,
+   0.9994841428677618
+  ]
+ },
+ "linked|1-hop": {
+  "n": 1200,
+  "complete": 1.0,
+  "exact": 0.0,
+  "tables": 89.7025,
+  "tokens": 6357.234166666667,
+  "complete_ci": [
+   0.9969306538918997,
+   1.0
+  ]
+ },
+ "linked|2-hop": {
+  "n": 1200,
+  "complete": 1.0,
+  "exact": 0.0,
+  "tables": 293.45166666666665,
+  "tokens": 15501.008333333333,
+  "complete_ci": [
+   0.9969306538918997,
+   1.0
+  ]
+ },
+ "linked|Path search, all joins, unit cost": {
+  "n": 1200,
+  "complete": 0.935,
+  "exact": 0.9091666666666667,
+  "tables": 2.671666666666667,
+  "tokens": 166.99083333333334,
+  "complete_ci": [
+   0.919538024319811,
+   0.9482845669375995
+  ]
+ },
+ "linked|Path search, approved joins, unit cost": {
+  "n": 1200,
+  "complete": 0.955,
+  "exact": 0.9291666666666667,
+  "tables": 2.671666666666667,
+  "tokens": 167.71666666666667,
+  "complete_ci": [
+   0.9416899807027223,
+   0.9660167763845223
+  ]
+ },
+ "linked|Path search, approved joins, log-trust cost": {
+  "n": 1200,
+  "complete": 0.9633333333333334,
+  "exact": 0.7641666666666667,
+  "tables": 2.925,
+  "tokens": 195.62416666666667,
+  "complete_ci": [
+   0.9510871968791684,
+   0.9732339386457252
+  ]
+ },
+ "linked|Path search, approved joins, bounded-trust cost": {
+  "n": 1200,
+  "complete": 0.96,
+  "exact": 0.9341666666666667,
+  "tables": 2.671666666666667,
+  "tokens": 167.78916666666666,
+  "complete_ci": [
+   0.9473132836461216,
+   0.9703625254707742
+  ]
+ },
+ "linked|BM25 top-5": {
+  "n": 1200,
+  "complete": 0.29833333333333334,
+  "exact": 0.0,
+  "tables": 5.0,
+  "tokens": 263.49666666666667,
+  "complete_ci": [
+   0.2725506257820042,
+   0.3251082473961221
+  ]
+ },
+ "linked|BM25 top-20": {
+  "n": 1200,
+  "complete": 0.5183333333333333,
+  "exact": 0.0,
+  "tables": 20.0,
+  "tokens": 939.6716666666666,
+  "complete_ci": [
+   0.48963050382154355,
+   0.5469461183776905
+  ]
+ },
+ "linked|Full schema": {
+  "n": 1200,
+  "complete": 1.0,
+  "exact": 0.0,
+  "tables": 300.0,
+  "tokens": 15842.0,
+  "complete_ci": [
+   0.9969306538918997,
+   1.0
+  ]
+ }
+}
